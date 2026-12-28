@@ -1,0 +1,3 @@
+# Support
+
+Report a reproducible issue using the fictional pattern name, painted cell coordinates and palette indexes, selected traversal and method, expected bytes or counts and observed result. For layout issues include viewport, browser version and motion preference. Never send actual private files, sensitive data or executable samples. See [model](docs/MODEL.md) for exact format semantics and [testing](docs/TESTING.md) for retry and count questions. Use [security guidance](SECURITY.md) for private security reporting. This preview provides no actual image codec service or support guarantee.

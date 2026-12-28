@@ -1,0 +1,16 @@
+name: Functional issue
+description: Reproduce an original synthetic tile or byte comparison issue.
+body:
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pattern, edits, order and method
+      description: Only fictional palette indexes; do not attach real files.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual bytes or visible state
+    validations:
+      required: true

@@ -1,0 +1,6 @@
+[
+{"id":"bars","title":"Signal bars","description":"Horizontal two-row bands produce long runs across rows and shorter runs down columns.","rows":["00000000","00000000","11111111","11111111","22222222","22222222","33333333","33333333"]},
+{"id":"checker","title":"Cross-check","description":"Alternating two colors make many short runs and demonstrate expansion.","rows":["01010101","10101010","01010101","10101010","01010101","10101010","01010101","10101010"]},
+{"id":"frame","title":"Frame specimen","description":"A dark border, ivory interior and coral/cobalt center create mixed run lengths.","rows":["33333333","30000003","30122103","30211203","30211203","30122103","30000003","33333333"]},
+{"id":"solid","title":"Blank ivory","description":"All cells share the same palette index, giving one run of length 64.","rows":["00000000","00000000","00000000","00000000","00000000","00000000","00000000","00000000"]}
+]

@@ -1,0 +1,10 @@
+name: Model or documentation correction
+description: Suggest a specific correction to the bounded codec.
+body:
+  - type: textarea
+    id: concern
+    attributes:
+      label: Concern and independent expected byte or count
+      description: Use an invented geometric example only.
+    validations:
+      required: true

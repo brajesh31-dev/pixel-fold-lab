@@ -1,0 +1,5 @@
+# Contributing
+
+This source preview does not itself grant reuse or contributor terms. Confirm the intended contribution terms before submitting code. Preserve original geometric patterns, fixed bounds, exact decoder verification, transparent payload-only counts, no external service and accessible keyboard editing. Do not add real image datasets, benchmark samples, third-party codec code, protected art/music, file uploads, surveillance, encryption claims or actual compression performance claims.
+
+For a model change, provide an independent expected byte array or decoding assertion rather than relying solely on round-trip behavior. A matching encoder and decoder can share a mistake, so independently calculated bytes matter. Rerun native tests and applicable actual browser journeys; preserve focus, clear labels, no-op undo and the difference between filtering receipt rows and changing payload contents. Report only executed verification. No distribution or release permission follows from an accepted contribution.

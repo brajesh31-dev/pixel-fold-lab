@@ -67,3 +67,7 @@ The official [Global Data Compression Competition 2020 rules](https://www.global
 - [Rights notice](NOTICE.md)
 
 Everything remains in browser memory; no file import, upload, account, analytics, external API or submission. Refresh clears the edit state. This source preview contains no active publication package or separate reuse license.
+
+## Verified hosted source preview
+
+[Open Pixel Fold Lab](https://brajesh31-dev.github.io/pixel-fold-lab/). On 2026-12-28, exact source commit `d7f9b19cf231258860b66526695f2a9c2f6db9ae` passed [Pages/browser verification](https://github.com/brajesh31-dev/pixel-fold-lab/actions/runs/52287826531) and [CodeQL](https://github.com/brajesh31-dev/pixel-fold-lab/actions/runs/52287826472). Ten expected public resources matched their source bytes; an unknown route returned the exact custom HTTP 404. In actual live browser interaction, Signal bars had a 16-byte fixed payload and a 4-byte row-traversal run-length payload, receipt 3C 3D 3E 3F. Switching to column traversal yielded 32 bytes (16-byte expansion), while decoded 64/64 cells stayed exact. The native Space key painted the first cell from ivory to cobalt; Undo restored ivory and the decoded tile remained exact at both steps. All four GitHub security alert lists showed zero open findings, main was the only branch, and no PRs or issues were open at this check. This is a point-in-time original educational source preview, not a standalone image codec benchmark, reuse licence or real file format.

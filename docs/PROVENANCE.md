@@ -1,0 +1,9 @@
+# Primary reference and original patterns
+
+The official [Global Data Compression Competition 2020 rules](https://www.globalcompetition.compression.ru/rules/) describe a software competition in which a decoder must restore the original information losslessly. The organizer's public [competition overview](https://globalcompetition.compression.ru/) identifies several large-data compression categories. This context inspired an independently authored small educational reversible-byte model. The actual event was a coding competition, not a hackathon entry by this project. No competition eligibility, participation, award, ranking or organizer endorsement is claimed.
+
+No test sets, entrant software, third-party codec implementation, official result, executable data, photos, music, or organizer brand assets are incorporated. The application does not submit anything. It does not assess benchmark scores, performance, security, real image files or compatibility with another encoding.
+
+All four sample tiles in [patterns.json](../site/patterns.json) are newly authored geometric arrays. Signal bars uses four bands, each two rows of equal indexes. Cross-check alternates ivory and cobalt with shifts across rows. Frame specimen uses an ink border and symmetric interior of ivory, coral and cobalt cells. Blank ivory uses one constant palette index. The data consists solely of strings of digits 0 through 3 representing fictional cells. It is not recorded sensor data, satellite images, protected artwork, actual machine diagrams, real signal imagery or evidence of scientific measurements.
+
+The original [fold.svg](../site/fold.svg) depicts a fabricated desktop instrument and abstract byte receipt. It is decorative and does not reproduce a real product, participant project or official graphic. The working grid is rendered from the local arrays, not extracted from the illustration. User edits change only these synthetic palette indexes, and remain in memory.
